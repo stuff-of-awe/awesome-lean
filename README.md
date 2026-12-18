@@ -23,5 +23,6 @@ Stuff of Awe starter collection, assembled 3 November 2026. Original annotations
 - [Lean4Lean](https://github.com/digama0/lean4lean) — Reimplementation of the Lean 4 kernel in Lean with formal metatheory work. It follows the C++ kernel closely; do not mistake it for an entirely independent implementation or a completed proof of all kernel properties.
 - [nanoda](https://github.com/ammkrn/nanoda_lib) — Alternative Lean 4 checker written in Rust. It can recheck exported declarations with a distinct implementation, but its availability does not establish that its implementation has been formally proved correct.
 - [Lean Kernel Arena](https://arena.lean-lang.org/) — Compare checker behaviour on accepted, rejected, and corner-case declarations. Treat comparative testing separately from a proof of soundness.
+- [ProofSpeed](https://github.com/nazeeh111/ProofSpeed) - Profile Lean 4 proof costs, rewrite expensive proof bodies, and independently replay with Lean, Lean4Lean, and Nanoda.
 
 For assurance, record the exact Lean version, exported declarations, checker version, allowed axioms and any rejected/unsupported cases. No independent checking was executed for this curation update. Related [proof-checking and verified-machine guide](https://github.com/stuff-of-awe/awesome-provable/pull/18) is in draft review.
