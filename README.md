@@ -9,6 +9,7 @@ Start with Lean 4 to write a theorem, then find the lemmas that mathlib already 
 - [Lean community](https://leanprover-community.github.io/) — Find Zulip and ask about a small reproducible goal.
 - [Earlier community catalogue](https://github.com/paolobrasolin/awesome-lean) — Compare historical resources and check the Lean version before following them.
 - [Lean programming catalogue](https://github.com/saviorand/awesome-lean-programming) — Explore libraries for programming in Lean 4.
+- [Awesome Lean 4 Open Problems](https://github.com/AIandLabor/awesome-lean4-open-problems) — Find open mathematical problems that have been stated in Lean 4, with the collections, benchmarks and tools used to formalize them.
 
 ## A first exercise
 
